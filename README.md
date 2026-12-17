@@ -4,5 +4,5 @@
 
 ## Citation
 ```
-NR Balchan, OM Edwards, Y Shin, KM Banks, MS Reichert, LN Barrow, D Esquerré. 2026. Biogeographic history and Bergmann’s rule, not genetic isolation, drive genetic and morphological differentiation in crawfish frogs (*Rana areolata*). Journal of Biogeography 53: e70453.
+NR Balchan, OM Edwards, Y Shin, KM Banks, MS Reichert, LN Barrow, D Esquerré. 2026. Biogeographic history and Bergmann’s rule, not genetic isolation, drive genetic and morphological differentiation in crawfish frogs (Rana areolata). Journal of Biogeography 53: e70453.
 ```
